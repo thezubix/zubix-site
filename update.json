@@ -1,11 +1,10 @@
 {
- "version": "1.10.0",
- "sha256": "5d1bf799c97dbdc36944ebaa88c5a8a0d01e41d38edbeacbfc9da3f4bbc1fb9c",
+ "version": "1.11.0",
+ "sha256": "f8f198cd90f256ade44c336ca436d5983d87c2f3b2a197c44856bc434c780823",
  "date": "2026-12-24",
  "notes": [
-  "Updates with one click, from Plugins or Zubix, Updates",
-  "Blog page",
-  "New and Open marks for enquiries",
-  "Scenes and pictures show on a first visit"
+  "Your own fonts: add them under Zubix, Fonts",
+  "Font, size, weight and spacing for every section, in Elementor under Style",
+  "Headings and text of the whole site can use any Google font"
  ]
 }
