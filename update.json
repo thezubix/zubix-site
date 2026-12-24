@@ -1,9 +1,10 @@
 {
- "version": "1.12.0",
- "sha256": "29d40548f005b16802318b377640f67a0b1402dc64bbf5317e025b2c784466ed",
- "date": "2026-12-24",
+ "version": "1.13.0",
+ "sha256": "aa1a65345bea9ac66b52f6973874dc183e7d4f67ce152a76b1486b43f0176047",
+ "date": "2026-12-25",
  "notes": [
-  "Any font now sits right in the headings and the blue box",
-  "Heading letters, size, weight and spacing for the whole site, under Zubix, Fonts"
+  "Every text of every section has its own font, size and colour: Elementor, Style, Each text",
+  "A sign of your choice after each number, like + or %",
+  "Numbers stay on one line"
  ]
 }
