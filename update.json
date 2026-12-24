@@ -1,10 +1,9 @@
 {
- "version": "1.11.0",
- "sha256": "f8f198cd90f256ade44c336ca436d5983d87c2f3b2a197c44856bc434c780823",
+ "version": "1.12.0",
+ "sha256": "29d40548f005b16802318b377640f67a0b1402dc64bbf5317e025b2c784466ed",
  "date": "2026-12-24",
  "notes": [
-  "Your own fonts: add them under Zubix, Fonts",
-  "Font, size, weight and spacing for every section, in Elementor under Style",
-  "Headings and text of the whole site can use any Google font"
+  "Any font now sits right in the headings and the blue box",
+  "Heading letters, size, weight and spacing for the whole site, under Zubix, Fonts"
  ]
 }
