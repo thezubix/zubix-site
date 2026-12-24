@@ -1,10 +1,9 @@
 {
- "version": "1.13.0",
- "sha256": "aa1a65345bea9ac66b52f6973874dc183e7d4f67ce152a76b1486b43f0176047",
+ "version": "1.14.0",
+ "sha256": "ad6983bad5a593ec103abe8510c4978342068876a5b3680942c3b1c8a0c7583b",
  "date": "2026-12-25",
  "notes": [
-  "Every text of every section has its own font, size and colour: Elementor, Style, Each text",
-  "A sign of your choice after each number, like + or %",
-  "Numbers stay on one line"
+  "The pictures and videos of the site are now in Media, with clear names, and the site uses those copies",
+  "A picture deleted from Media does not leave an empty place: the site goes back to its own copy"
  ]
 }
